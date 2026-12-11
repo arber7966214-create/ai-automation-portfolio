@@ -1,15 +1,34 @@
 # Verification and release discipline
 
-The standalone lead intake example covers validation, normalization, consent, bot-field detection, invalid channels, routing, repeated events, conflicting events, repeat-contact updates and no side effects after rejection.
+## Reproduce the current code evidence
 
-Run the example locally with Node.js 20+; the test command is documented in the root README. Passing local tests establish the behavior of this sample only, not the live status of the original projects.
+Requires Node.js 20+. No installation of external dependencies is needed.
+
+```bash
+npm test
+npm run demo
+```
+
+| Suite | Local verification, 2026-12-11 |
+| --- | ---: |
+| Lead intake | 11/11 |
+| Sales-event synchronization | 9/9 |
+| Human approval gate | 8/8 |
+| **Total** | **28/28** |
+
+All three examples also executed locally. This establishes the behavior of the standalone reference implementations, not the live status of original projects.
 
 ## Release checklist
 
-- Define expected input/output and failure behavior.
-- Run regression tests with synthetic data.
-- Check secrets, credentials, private files and real contact records are excluded.
-- Verify idempotency and reject unsafe inputs.
-- Separate real external operations from test adapters.
-- Require appropriate approvals for publishing, sending or spend.
-- Track the environment, test evidence and unverified assumptions.
+- Define input/output, acceptance criteria and failure behavior.
+- Use synthetic data and isolate credentials outside examples.
+- Test idempotency, malformed input, stale events and approval boundaries.
+- Keep external calls behind explicit, production-specific adapters.
+- Validate provider capabilities and event contracts before integration.
+- Add concurrent, persistence and recovery testing for production deployments.
+- Require appropriate authorization for publication, payment or other consequential actions.
+- Document the environment, test evidence and remaining assumptions.
+
+## Limitations
+
+The reference stores are in-memory and single-process. They are not production-ready persistence layers. Real deployments require authenticated requests, durable transaction boundaries, retention controls, role authorization, monitoring and provider-specific integration tests.

@@ -9,3 +9,4 @@
 | VEXORA | Local game prototype; asset organization and integration | Historical R4 notes record 54 species and 392 meshes; no commercial release verified |
 
 The engineering focus is modular design, state and artifact contracts, controlled generation, validation, repeatability and transparent reporting. No private source code or internal documents are reproduced here.
+

@@ -43,3 +43,4 @@
 | Human review | Approval of external content or consequential changes |
 | State tracking | Pipeline visibility and recovery |
 | Safe default | Prevent uncontrolled campaign spend or publication |
+

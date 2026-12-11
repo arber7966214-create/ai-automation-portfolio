@@ -1,0 +1,12 @@
+{
+  "name": "ai-automation-portfolio",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Independent, testable automation and integration reference implementations",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test demos/lead-intake/lead-intake.test.mjs demos/sales-sync/sales-sync.test.mjs demos/approval-gate/approval-gate.test.mjs",
+    "demo": "node demos/lead-intake/example.mjs && node demos/sales-sync/example.mjs && node demos/approval-gate/example.mjs"
+  }
+}

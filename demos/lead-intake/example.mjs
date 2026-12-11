@@ -7,3 +7,4 @@ console.log('First intake:', first.status);
 console.log('Webhook retry:', intake.submit(input).status);
 console.log('Missing consent:', intake.submit({...input,eventId:'demo-2',consent:false}).status);
 console.log('Simulated actions:', intake.outbox.length);
+

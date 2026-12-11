@@ -70,3 +70,4 @@ export class Intake {
 
   get outbox() { return this.#outbox.map(x => ({ ...x })); }
 }
+

@@ -64,3 +64,4 @@ test('rejected input has no side effect', () => {
   assert.equal(intake.submit(valid({consent:false})).status, 'rejected');
   assert.equal(intake.outbox.length, 0);
 });
+

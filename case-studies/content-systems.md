@@ -31,3 +31,4 @@ flowchart TD
 - Human review before publishing; explicit approval and rejection pathways.
 - Validation of structured outputs and management of asynchronous callbacks.
 - Distinction between local tests, synthetic end-to-end tests and actual external-service runs.
+
